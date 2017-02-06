@@ -1,17 +1,19 @@
 ## GET /libraries
 
+List all libraries
+
 Response
 
 ```json
 [
   {
-    id: int,
-    name: string,
-    available: int,
-    capacity: int,
-    energyEfficiency: int,
-  }
-  ,...
+    "id": "int",
+    "name": "string",
+    "available": "int",
+    "capacity": "int",
+    "energyEfficiency": "int",
+  },
+  {}
 ]
 ```
 
@@ -23,20 +25,20 @@ Response:
 
 ```json
 {
-  id: int,
-  name: string,  
-  available: int,
-  capacity: int,
-  energyEfficiency: int,
-  spaceMap: {
-    gridHeight: int,
-    gridWidth: int,
-    seats: [
+  "id": "int",
+  "name": "string", 
+  "available": "int",
+  "capacity": "int",
+  "energyEfficiency": "int",
+  "spaceMap": {
+    "gridHeight": "int",
+    "gridWidth": "int",
+    "seats": [
       {
-        coordinate: [int, int],
-        available: true
+        "coordinate": ["int", "int"],
+        "available": true
       },
-      ...
+      {}
     ]
   }
 }
@@ -53,13 +55,12 @@ Response:
 ```json
 [
   {
-    id: int
-    name: string,  
-    available: int,
-    capacity: int,
-    energyEfficiency: int,
-  }
-  ,
-  ...
+    "id": "int",
+    "name": "string",
+    "available": "int",
+    "capacity": "int",
+    "energyEfficiency": "int",
+  },
+  {}
 ]
 ```
