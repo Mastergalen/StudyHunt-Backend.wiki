@@ -64,3 +64,11 @@ Response:
   {}
 ]
 ```
+
+---
+
+## PUT /sensors/{id}
+
+Parameters:
+
+* gridEyeImage: 2D Array 8x8, heatmap info
