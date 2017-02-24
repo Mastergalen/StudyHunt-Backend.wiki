@@ -67,8 +67,19 @@ Response:
 
 ---
 
-## PUT /sensors/{id}
+## POST /sensors/{sensorId}
 
-Parameters:
+Request body:
 
-* gridEyeImage: 2D Array 8x8, heatmap info
+```
+{
+  sensorId: string,
+  temperature: float,
+  luminosity: int
+  seats: {
+    "a": bool,
+    "b": bool,
+    ...
+  }
+}
+```
