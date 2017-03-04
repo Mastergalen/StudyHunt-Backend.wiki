@@ -77,8 +77,9 @@ Request body:
   temperature: float,
   luminosity: int
   seats: {
-    "a": bool,
-    "b": bool,
+    "1": bool,
+    "2": bool,
+    "3": bool,
     ...
   }
 }
