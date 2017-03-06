@@ -1,3 +1,5 @@
+Prefix all requests with `/api/v1`
+
 ## GET /libraries
 
 List all libraries
