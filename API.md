@@ -86,3 +86,15 @@ Request body:
   }
 }
 ```
+
+## GET /global
+
+Gets the global free seat capacity and energy efficiency.
+
+```
+{
+  "energyEfficiency": int,
+  "capacity": int,
+  "vacantSeats": int
+}
+```
