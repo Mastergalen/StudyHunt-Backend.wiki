@@ -71,6 +71,8 @@ Response:
 
 ## POST /sensors/{sensorId}
 
+Send live data from sensor to the backend.
+
 Request body:
 
 ```
